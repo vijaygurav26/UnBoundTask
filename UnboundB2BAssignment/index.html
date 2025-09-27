@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tru Performance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Section1 -->
+  <header class="section1" id="section1-header">
+    <div class="section1-btn" id="section1-menuBtn">
+        <span></span><span></span><span></span>
+    </div>
+    <div class="section1-title">Tru Performance</div>
+    <div class="section1-search">&#128269;</div>
+    
+  </header>
+
+  <!-- Section2 -->
+  <div class="section2" id="section2-card">
+    <a href="#" id="section2-pagesLink">Pages-1</a>
+    <a href="#" id="section2-emailMarketingLink">Email Marketing</a>
+  </div>
+
+  <!-- Section3 -->
+  <main class="section3" id="section3-main">
+    <div class="section3-thumb" style="height: 200px;">
+        <img src="./images/image-1.jpeg" alt="Preview 1">
+    </div>
+    <div class="section3-thumb">
+        <img src="./images/image-2.jpeg" alt="Preview 2">
+    </div>
+  </main>
+
+  <!-- Section4 -->
+  <div class="section4 active" id="section4-bottomSheet">
+    <div class="section4-handle" id="section4-handle"></div>
+    <button class="section4-btn primary" id="section4-signupBtn">Sign up</button>
+    <button class="section4-btn secondary" id="section4-loginBtn">Log in</button>
+  </div>
+
+  <!-- Section5 -->
+  <div id="section5-modal" class="section5">
+    <div class="section5-content">
+      <span class="section5-close" onclick="closeModal('section5-modal')">&times;</span>
+      <h2>Log in Or Sign up</h2>
+      <div class="section5-google">
+        <span class="google-icon"></span> 
+        Continue with Google
+    </div>
+      <div class="section5-separator">or</div>
+      <form style="width:100%;">
+        <div class="section5-input">
+            <label for="section5-emailInput" style="text-align: center;">EMAIL</label>
+            <input type="email" id="section5-emailInput" required>
+        </div>
+        <button type="submit" class="section5-submit">Continue with email</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
